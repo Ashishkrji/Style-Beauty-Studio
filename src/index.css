@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-playfair: 'Playfair Display', serif;
+  --font-cormorant: 'Cormorant Garamond', serif;
+  --font-poppins: 'Poppins', sans-serif;
+
+  --color-burgundy: #7A1F3D;
+  --color-burgundy-light: #9d2e53;
+  --color-gold: #D4AF37;
+  --color-gold-light: #e6c863;
+  --color-blush: #FCE6EA;
+  --color-navy: #1A1A2E;
+  --color-ink: #222222;
+  --color-surface: #FAFAFA;
+}
+
+body {
+  font-family: var(--font-poppins);
+  color: var(--color-ink);
+  background-color: #FFFFFF;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-playfair);
+}
+
+.subtitle {
+  font-family: var(--font-cormorant);
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.gradient-luxury {
+  background: linear-gradient(135deg, var(--color-burgundy) 0%, #ab566e 45%, var(--color-gold) 100%);
+}
+
+.text-gradient {
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-image: linear-gradient(135deg, var(--color-burgundy) 0%, var(--color-gold) 100%);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAFAFA;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-burgundy);
+}
+
+.style-hero-wrapper > span {
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+}
+
+.style-gallery-wrapper > span {
+  width: 100% !important;
+  display: block !important;
+}

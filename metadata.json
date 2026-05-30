@@ -1,0 +1,6 @@
+{
+  "name": "Style Beauty Studio",
+  "description": "Premium Bridal Makeup, Hair Styling & Beauty Services in Ludhiana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
